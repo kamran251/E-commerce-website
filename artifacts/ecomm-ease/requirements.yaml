@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "For page transitions and smooth UI animations"
+  "recharts": "For admin dashboard analytics charts"
+  "date-fns": "For formatting dates in orders and admin views"
+  "react-hook-form": "For robust form handling in checkout and admin"
+  "@hookform/resolvers": "For zod validation integration with forms"
+
+images:
+  - path: "artifacts/ecomm-ease/public/images/logo.png"
+    description: "Minimal modern geometric abstract logo mark for an e-commerce brand called Ecomm-ease. Warm amber and dark slate colors, clean, flat, transparent background"
+    aspect_ratio: "1:1"
+  - path: "artifacts/ecomm-ease/public/images/hero-banner.png"
+    description: "Minimalist modern 3D lifestyle photography setup of abstract product display podiums with warm amber lighting, soft shadows, retail e-commerce aesthetic, beige and cream background"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using generated API hooks from @workspace/api-client-react
+  - Simulating an auth context by allowing free routing to /admin for demonstration
+  - Cart state managed via local React Context and localStorage
